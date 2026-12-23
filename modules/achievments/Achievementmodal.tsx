@@ -135,7 +135,7 @@ export default function AchievementModal({ selected, onClose }: AchievementModal
                                     >
                                         {[
                                             { label: t("credentialId"), value: selected.credential, mono: true },
-                                            { label: t("issueDate"), value: selected.date },
+                                            { label: t("issueDate"), value: t.has(`dates.${selected.id}`) ? t(`dates.${selected.id}`) : selected.date },
                                             { label: t("type"), value: selected.type },
                                             { label: t("category"), value: selected.category },
                                         ].map((row) => (

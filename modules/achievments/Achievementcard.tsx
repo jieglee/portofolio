@@ -10,6 +10,7 @@ interface AchievementCardProps {
 
 export default function AchievementCard({ item, onShowDetail }: AchievementCardProps) {
     const t = useTranslations("Achievements");
+    const displayDate = t.has(`dates.${item.id}`) ? t(`dates.${item.id}`) : item.date;
     return (
         <motion.a
             layoutId={`card-${item.id}`}
@@ -29,6 +30,7 @@ export default function AchievementCard({ item, onShowDetail }: AchievementCardP
                 <img
                     src={item.image}
                     alt={t(`items.${item.id}`)}
+                    style={item.imagePosition ? { objectPosition: item.imagePosition } : undefined}
                     className="h-full w-full object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-[0.4]"
                 />
 
@@ -83,7 +85,7 @@ export default function AchievementCard({ item, onShowDetail }: AchievementCardP
                         ))}
                     </div>
                     <span className="shrink-0 whitespace-nowrap text-[10px] text-muted-foreground">
-                        {item.date}
+                        {displayDate}
                     </span>
                 </div>
             </motion.div>

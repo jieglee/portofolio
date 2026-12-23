@@ -10,10 +10,24 @@ export type Achievement = {
     type: string;
     category: string;
     image: string;
+    /** Optional CSS object-position for the card thumbnail (e.g. "top" for portrait certificates). */
+    imagePosition?: string;
     tags: string[];
 };
 
 export const achievements: Achievement[] = [
+    {
+        id: 16,
+        title: "DISC Personality System Graph",
+        issuer: "DISC Personality Assessment",
+        date: "Desember 2026",
+        credential: "",
+        type: "Certificate",
+        category: "Personal Development",
+        image: "/images/achievments/disc-personality-certificate.jpeg",
+        imagePosition: "top",
+        tags: ["DISC", "Personality"],
+    },
     {
         id: 15,
         title: "Belajar Dasar AI",
