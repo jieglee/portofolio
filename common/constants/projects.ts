@@ -17,7 +17,10 @@ export type TechKey =
   | "vite"
   | "supabase"
   | "expo"
-  | "express";
+  | "express"
+  | "hono"
+  | "bun"
+  | "threejs";
 
   
 
@@ -34,6 +37,17 @@ export interface ProjectItem {
 }
 
 export const PROJECTS: ProjectItem[]  = [
+{
+    slug: "wavy",
+    title: "Wavy — Concert Ticketing Platform",
+    description:
+        "A full-stack concert ticketing platform with a Next.js storefront and Backstage dashboard, an Expo mobile app for customers and gate staff, and a Hono + Bun REST API. Features Midtrans payments, an interactive 3D venue, and Ed25519-signed QR tickets with offline validation.",
+    thumbnail: "/images/projects/wavy.png",
+    featured: true,
+    techStack: ["nextjs", "typescript", "tailwind", "threejs", "expo", "hono", "bun", "postgresql"],
+    sourceUrl: "https://github.com/jieglee/wavy-next",
+    demoUrl: "",
+},
 {
     slug: "lapor-gas",
     title: "LaporGas — Civic Complaint Platform",

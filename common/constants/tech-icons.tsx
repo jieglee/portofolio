@@ -20,6 +20,7 @@ import { SiSupabase } from "react-icons/si";
 import { SiExpo } from "react-icons/si";
 import { SiMysql } from "react-icons/si";
 import { SiExpress } from "react-icons/si";
+import { SiHono, SiBun, SiThreedotjs } from "react-icons/si";
 
 
 
@@ -31,6 +32,24 @@ interface TechMeta {
 }
 
 export const TECH_MAP: Record<TechKey, TechMeta> = {
+  hono: {
+    label: "Hono",
+    Icon: SiHono,
+    color: "#ffffff",
+    bg: "#E36002",
+  },
+  bun: {
+    label: "Bun",
+    Icon: SiBun,
+    color: "#14151A",
+    bg: "#FBF0DF",
+  },
+  threejs: {
+    label: "Three.js",
+    Icon: SiThreedotjs,
+    color: "#ffffff",
+    bg: "#000000",
+  },
   supabase: {
     label: "Supabase",
     Icon: SiSupabase,
