@@ -5,6 +5,7 @@ import { PROJECTS } from "@/common/constants/projects";
 import { routing } from "@/i18n/routing";
 import { setRequestLocale } from "next-intl/server";
 import ProjectDetailPage from "@/modules/projects/ProjectDetailPage";
+import WavyCaseStudy from "@/modules/projects/wavy/WavyCaseStudy";
 
 interface PageProps {
   params: Promise<{
@@ -30,6 +31,11 @@ export default async function Page({ params }: PageProps) {
 
   if (!project) {
     notFound();
+  }
+
+  // Wavy has a dedicated case study page; every other project keeps the markdown template.
+  if (project.slug === "wavy") {
+    return <WavyCaseStudy project={project} />;
   }
 
   let content = `# ${project.title}\n\n${project.description}`;
